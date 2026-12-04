@@ -1,0 +1,51 @@
+# Démos AI Mastery — Jours 1 à 3 (Python 3.10 à 3.12 recommandé)
+# Installation :  python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+
+# Base
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4
+scipy>=1.11
+pillow>=10.0
+pydantic>=2.6
+
+# Notebooks (JupyterLab ≥ 4.1 affiche les diagrammes Mermaid de la démo 2.7)
+jupyterlab>=4.1
+ipywidgets>=8.0
+
+# LLM locaux (le serveur Ollama s'installe à part : https://ollama.com)
+ollama>=0.6
+
+# 1.2 : projection UMAP (sinon t-SNE de scikit-learn)
+umap-learn>=0.5
+
+# 1.4 : CLIP (premier lancement : téléchargement du modèle, environ 600 Mo)
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40
+
+# 1.5 : environnements de Reinforcement Learning
+gymnasium>=1.0
+stable-baselines3>=2.3      # optionnel (cellule PPO)
+
+# 1.6 : solveur de contraintes
+ortools>=9.10
+
+# Jour 2 : agents (versions testées : langchain 1.4.9, langchain-core 1.7.6, langchain-ollama 1.1.0, langgraph 1.2.20)
+# Les API changent vite : rester sur ces versions majeures.
+langchain>=1.4,<2
+langchain-core>=1.7,<2
+langchain-ollama>=1.1,<2
+langgraph>=1.2,<2
+
+# Jour 3 : traces et évaluation (3.9, 3.10) ; sans clé LangSmith, le traceur local prend le relais
+langsmith>=0.4
+
+# 3.11 (facultatif) : modèle propriétaire derrière init_chat_model, par exemple
+# langchain-anthropic>=1.0
+
+# 2.2 : client compatible OpenAI (Ollama en local, ou un modèle par API si OPENAI_API_KEY est définie)
+openai>=1.40
+diffusers>=0.30
+scipy>=1.10
